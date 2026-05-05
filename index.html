@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Peta Lokasi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="panel">
+        <h2>Petunjuk</h2>
+        <ul class="tips">
+          <li>Double-click peta untuk menambah lokasi.</li>
+          <li>Gunakan Ctrl + scroll untuk zoom.</li>
+          <li>Drag peta untuk geser.</li>
+          <li>Hubungkan lokasi lewat tombol Hubungkan.</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h2>Daftar Lokasi</h2>
+        <ul id="locationList" class="list"></ul>
+      </div>
+
+      <div class="panel">
+        <h2>Find Route</h2>
+        <div class="field">
+          <label for="fromSelect">Dari</label>
+          <select id="fromSelect"></select>
+        </div>
+        <div class="field">
+          <label for="toSelect">Ke</label>
+          <select id="toSelect"></select>
+        </div>
+        <div class="field">
+          <label for="sortSelect">Urutkan</label>
+          <select id="sortSelect">
+            <option value="fastest" selected>Tercepat</option>
+            <option value="cheapest">Termurah</option>
+          </select>
+        </div>
+        <button id="findRouteBtn" class="primary" disabled>Cari</button>
+        <div id="routeResults" class="results"></div>
+      </div>
+    </aside>
+
+    <main class="map-area">
+      <div class="toolbar">
+        <button id="zoomIn">+</button>
+        <button id="zoomOut">-</button>
+        <span id="statusText">Siap</span>
+      </div>
+
+      <div id="mapViewport" class="map-viewport">
+        <div id="mapContent" class="map-content">
+          <img id="mapImage" src="assets/map-smk.svg" alt="Peta" draggable="false" />
+          <svg id="connectionsLayer" class="connections" viewBox="0 0 1200 800" preserveAspectRatio="xMinYMin meet"></svg>
+          <div id="markersLayer" class="markers"></div>
+        </div>
+      </div>
+
+      <div id="popup" class="popup hidden">
+        <div class="popup-card">
+          <h3 id="popupTitle">Tambah Lokasi</h3>
+          <div id="popupBody"></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
