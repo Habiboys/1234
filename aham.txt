@@ -1,0 +1,31 @@
+Tampilan peta
+✓ Tampilkan area peta menggunakan assets/map-smk.svg atau gambar peta lain yang disediakan
+panitia.
+✓ Peta memenuhi area kerja tanpa ruang kosong besar dan tetap dapat digunakan pada layar minimal
+1366 x 768.
+✓ Sediakan panel kecil berisi petunjuk penggunaan dan daftar lokasi yang sudah dibuat.
+• Tambah lokasi
+✓ Double-click pada peta membuka popup/form kecil untuk memasukkan nama lokasi.
+✓ Tekan Enter atau tombol Simpan untuk membuat marker.
+✓ Nama lokasi tidak boleh kosong dan tidak boleh sama persis dengan lokasi lain.
+✓ Marker menampilkan nama lokasi serta tombol Hubungkan dan Hapus.
+✓ Data lokasi tersimpan di localStorage sehingga tidak hilang saat halaman di-refresh.
+• Hubungkan lokasi
+✓ Klik tombol Hubungkan pada marker pertama, lalu klik marker tujuan.
+✓ Tampilkan form jarak dalam kilometer dan pilihan moda: Jalan Kaki, Bus, atau Kereta.
+✓ Gunakan aturan: Jalan Kaki 5 km/jam biaya Rp0/km warna #2E86DE; Bus 60 km/jam biaya
+Rp500/km warna #8E44AD; Kereta 100 km/jam biaya Rp700/km warna #27AE60.
+✓ Garis koneksi tampil sesuai warna moda dan label jarak muncul di tengah garis.
+✓ Satu pasangan lokasi boleh memiliki lebih dari satu moda, tetapi tidak boleh ada moda yang sama
+ganda untuk pasangan yang sama.
+
+• Cari rute
+✓ Sediakan panel Find Route dengan input Dari dan Ke berdasarkan nama lokasi.
+✓ Tombol Cari aktif jika kedua nama lokasi valid dan berbeda.
+✓ Tampilkan maksimal 5 rute langsung atau rute dengan 1 transit.
+✓ Setiap hasil menampilkan urutan lokasi, moda, total jarak, estimasi waktu, dan total biaya.
+✓ Hasil dapat diurutkan berdasarkan tercepat atau termurah. Urutan default adalah tercepat.
+• Pan dan zoom
+✓ Peta dapat di-zoom dengan Ctrl + scroll atau tombol plus/minus.
+✓ Saat zoom, peta dapat digeser dengan drag.
+✓ Marker dan garis tetap berada pada posisi yang benar saat peta digeser atau di-zoom.
